@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuclic — Panorama Geral 2026</title>
+    <!-- Fontes: Nunito e JetBrains Mono -->
+    <link rel="icon" href="nuclic-logo.svg" type="image/png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Nunito:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Vis.js para o Grafo -->
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-box">
+            <img src="nuclic-logo.svg" alt="Logo">
+        </div>
+        <div class="tagline">// Laboratório de Sistemas de Computação</div>
+        <h1>NUCLIC<span>.</span></h1>
+        <p class="intro-text">
+            Este relatório apresenta o panorama consolidado do ciclo 2026.1, detalhando o mapeamento de competências, o
+            status dos projetos e os níveis de integração do grupo, com base em dados coletados exclusivamente por meio
+            de nossa pesquisa interna semestral.
+        </p>
+    </header>
+
+    <nav>
+        <a href="#projetos">Projetos</a>
+        <a href="#pesquisa">Resultados Pesquisa</a>
+    </nav>
+
+<!-- PROJETOS -->
+<div id="projects"></div>
+<div class="sep"></div>
+<section class="section">
+    <div class="section-header">
+        <span class="section-num">// 03</span>
+        <h2>Projetos do <span>Nuclic</span></h2>
+        <div class="divider"></div>
+    </div>
+
+    <!-- Legenda de Status (Sincronizada com as classes do CSS) -->
+    <div class="legend-container" style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px;">
+        <div class="legend-item" style="display: flex; align-items: center; gap: 8px;">
+            <div class="badge st-exec">Em Execução</div>
+        </div>
+        <div class="legend-item" style="display: flex; align-items: center; gap: 8px;">
+            <div class="badge st-dev">Em Desenvolvimento</div>
+        </div>
+        <div class="legend-item" style="display: flex; align-items: center; gap: 8px;">
+            <div class="badge st-plan">Planejamento</div>
+        </div>
+        <div class="legend-item" style="display: flex; align-items: center; gap: 8px;">
+            <div class="badge st-remake">Remake</div>
+        </div>
+        <div class="legend-item" style="display: flex; align-items: center; gap: 8px;">
+            <div class="badge st-op">Em Operação</div>
+        </div>
+        <div class="legend-item" style="display: flex; align-items: center; gap: 8px;">
+            <div class="badge st-done">Concluído</div>
+        </div>
+    </div>
+
+    <div class="projects-grid">
+        <!-- ExpoIoT -->
+        <div class="project-card">
+            <div class="badge st-exec">Em Execução</div>
+            <h3>ExpoIoT - VI Edição</h3>
+            <p>Evento semestral organizado pelo Nuclic na UFC Campus Sobral, onde estudantes apresentam protótipos, áreas de estudo e soluções voltadas a IoT, robótica, software e IA para a comunidade acadêmica e sociedade.</p>
+        </div>
+
+        <!-- Célula de Robótica -->
+        <div class="project-card">
+            <div class="badge st-exec">Em Execução</div>
+            <h3>Célula de Robótica</h3>
+            <p>Iniciativa para preencher lacunas no ensino de robótica na universidade, com três grupos: Padawan (iniciantes/Arduino), Jedi (projetos intermediários) e Sith (projetos para competições e exposições).</p>
+        </div>
+
+        <!-- Reconhecimento de Componentes -->
+        <div class="project-card">
+            <div class="badge st-plan">Planejamento</div>
+            <h3>Reconhecimento de Componentes Eletrônicos</h3>
+            <p>Sistema de visão computacional para identificar componentes eletrônicos — de componentes básicos a módulos avançados - com capacidade de aprendizado contínuo de novos componentes.</p>
+        </div>
+
+        <!-- Braço Robótico -->
+        <div class="project-card">
+            <div class="badge st-plan">Planejamento</div>
+            <h3>Braço Robótico para Bancada</h3>
+            <p>Braço robótico assistente para a bancada do Nuclic, equipado com câmeras para auxiliar na movimentação e manuseio de objetos com precisão.</p>
+        </div>
+
+        <!-- Perceptive -->
+        <div class="project-card">
+            <div class="badge st-remake">Remake</div>
+            <h3>Perceptive</h3>
+            <p>Sistema autônomo com rover sensoriado que monitora variáveis ambientais e mapeia o espaço em tempo real. Um servidor central usa inteligência computacional para guiar o rover enquanto constrói o mapa.</p>
+        </div>
+
+        <!-- Projeto Nuclea -->
+        <div class="project-card">
+            <div class="badge st-dev">Em Desenvolvimento</div>
+            <h3>Projeto Nuclea</h3>
+            <p>Assistente de IA do Nuclic com visão computacional, processamento de texto e capacidades agênticas - conectado ao banco de dados, gerenciamento de membros, bot de componentes e controle do braço robótico.</p>
+        </div>
+
+        <!-- Site Reformulação -->
+        <div class="project-card">
+            <div class="badge st-dev">Em Desenvolvimento</div>
+            <h3>Site Nuclic - Reformulação</h3>
+            <p>Versão moderna do site do Nuclic, compilando todas as informações do grupo e servindo como ponte de contato entre o público e os projetos e ações desenvolvidos.</p>
+        </div>
+
+        <!-- Armário -->
+        <div class="project-card">
+            <div class="badge st-op">Em Operação</div>
+            <h3>Sistema de Monitoramento - Armário</h3>
+            <p>Sistema responsável por gerenciar os componentes eletrônicos do armário do Nuclic, incluindo funcionalidades de empréstimos, reservas e consultas.</p>
+        </div>
+
+        <!-- Servidor -->
+        <div class="project-card">
+            <div class="badge st-op">Em Operação</div>
+            <h3>Servidor do Nuclic</h3>
+            <p>Infraestrutura própria do Nuclic para hospedar projetos internos e atender a demanda da comunidade acadêmica por serviços de hospedagem.</p>
+        </div>
+
+        <!-- AlphaLibras -->
+        <div class="project-card">
+            <div class="badge st-op">Em Operação</div>
+            <h3>AlphaLibras</h3>
+            <p>Software de reconhecimento e ensino do alfabeto de Libras. Desenvolvido para acessibilidade e inclusão através de visão computacional.</p>
+        </div>
+
+        <!-- AEIOU -->
+        <div class="project-card">
+            <div class="badge st-done">Concluído</div>
+            <h3>AEIOU</h3>
+            <p>Sistema de hardware que facilita o ensino das vogais através da interação com peças encaixáveis em uma plataforma física.</p>
+        </div>
+
+        <!-- Radar das Águas -->
+        <div class="project-card">
+            <div class="badge st-done">Concluído</div>
+            <h3>Radar das Águas</h3>
+            <p>Desenvolvimento de software e hardware para monitoramento de drenagem pluvial - projeto da Prefeitura de Sobral executado por membro do Nuclic.</p>
+        </div>
+
+        <!-- Pulseira Auditiva -->
+        <div class="project-card">
+            <div class="badge st-done">Concluído</div>
+            <h3>Pulseira de Assistência Auditiva</h3>
+            <p>Pulseira que alerta com vibração o usuário quando uma campainha é acionada, indicando que alguém está chamando.</p>
+        </div>
+
+        <!-- Pulseira Idoso -->
+        <div class="project-card">
+            <div class="badge st-done">Concluído</div>
+            <h3>Pulseira de Assistência ao Idoso</h3>
+            <p>Dispositivo wearable que mede variáveis médicas do idoso, detecta quedas e permite monitoramento remoto em tempo real.</p>
+        </div>
+    </div>
+</section>
+
+    <!-- PESQUISA -->
+    <section id="pesquisa">
+        <div class="section-header">
+            <h2>Resultados da <span>Pesquisa Interna</span></h2>
+            <p>Panorama demográfico e acadêmico dos membros ativos do grupo.</p>
+            <div class="line"></div>
+        </div>
+
+        <!-- SEÇÃO 1: PERFIL E EDUCAÇÃO -->
+        <div class="dashboard" style="background-color: rgba(11, 151, 191, 0.03); border-color: var(--primary-light); margin-top: 40px;">
+            <p class="dashboard-description">
+                <strong>Perfil e Educação:</strong> Esta seção foca na identificação básica e no contexto acadêmico e idiomático do grupo.
+            </p>
+
+            <!-- Card 01: Semestre -->
+            <div class="metric-card">
+                <div class="metric-title">Distribuição por Semestre</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Este gráfico detalha em qual etapa do curso os membros se encontram, refletindo a maturidade acadêmica da equipe.
+                </p>
+                <div class="chart-columns">
+                    <div class="col-wrapper">
+                        <span class="col-value">1</span>
+                        <div class="col-bar" style="height: 25%;"></div>
+                        <span class="col-label">3º</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">4</span>
+                        <div class="col-bar highlight" style="height: 100%;"></div>
+                        <span class="col-label">7º</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">1</span>
+                        <div class="col-bar" style="height: 25%;"></div>
+                        <span class="col-label">9º</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">2</span>
+                        <div class="col-bar" style="height: 50%;"></div>
+                        <span class="col-label">10º</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">1</span>
+                        <div class="col-bar" style="height: 25%;"></div>
+                        <span class="col-label">14º</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 02: Nível de Inglês -->
+            <div class="metric-card">
+                <div class="metric-title">Nível de Inglês</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Métricas de proficiência para leitura de documentação técnica, DataSheets e consumo de tutoriais internacionais.
+                </p>
+                <div class="chart-pie-box">
+                    <div class="pie-circle" style="background: conic-gradient(var(--primary) 0% 77.8%, var(--primary-light) 77.8% 100%);"></div>
+                    <div class="pie-legend">
+                        <div class="legend-row">
+                            <div class="dot" style="background: var(--primary)"></div>
+                            <span><b>Intermediário:</b> 7 (77.8%)</span>
+                        </div>
+                        <div class="legend-row">
+                            <div class="dot" style="background: var(--primary-light)"></div>
+                            <span><b>Avançado:</b> 2 (22.2%)</span>
+                        </div>
+                        <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 10px; font-family: var(--font-code); color: var(--text-muted);">
+                            Amostra: 9 membros
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEÇÃO 2: DESENVOLVIMENTO DE SOFTWARE -->
+        <div class="dashboard" style="background-color: rgba(11, 151, 191, 0.03); border-color: var(--primary-light); margin-top: 40px;">
+            <p class="dashboard-description">
+                <strong>Desenvolvimento de Software:</strong> Habilidades de codificação e autonomia para a construção de sistemas e lógica de programação.
+            </p>
+
+            <!-- Card 03: Linguagens -->
+            <div class="metric-card">
+                <div class="metric-title">Linguagens de Programação</div>
+                <div class="bar-label"><span>Pergunta feita: Em qual(is) linguagem(ns) de programação você possui autonomia para desenvolver?</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Representa o volume de membros que possuem autonomia total para desenvolver soluções em cada linguagem citada.
+                </p>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Python</span><span>8/9</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 88%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>C++</span><span>7/9</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 77%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>C</span><span>4/9</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Javascript</span><span>4/9</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>SQL</span><span>4/9</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Typescript</span><span>2/9</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 22%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Java</span><span>2/9</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 22%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Bash / Shell Script</span><span>2/9</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 22%"></div></div>
+                </div>
+
+                
+            </div>
+
+            <!-- Card 04: Frameworks -->
+            <div class="metric-card">
+                <div class="metric-title">Frameworks & Back-end</div>
+                <div class="bar-label"><span>Pergunta feita: Quais Frameworks ou Tecnologias de Back-end você domina?</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Ferramentas de servidor e frameworks que os membros dominam para estruturação de aplicações.
+                </p>
+                <div class="tags-container">
+                    <span class="tag-pill active">Java (Spring Boot/...) (2 membros)</span>
+                    <span class="tag-pill active">Python (Flask/FastAPI/Django/...) (4 membros)</span>
+                    <span class="tag-pill active">Node.js (Express/NestJS/...) (3 membros)</span>
+                </div>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    * 3 membros indicaram nível iniciante, apenas um único contato ou nenhuma experiência específica em frameworks de back-end.
+                </p>
+            </div>
+
+            <!-- Card 05: Integração e APIs -->
+            <div class="metric-card">
+                <div class="metric-title">Integração e APIs</div>
+                <div class="bar-label"><span>Pergunta feita: Sobre Integração e APIs, em qual nível você se encontra?</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Nível de experiência em comunicação entre sistemas, desde o consumo básico até a arquitetura avançada de APIs.
+                </p>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Desenvolvedor: Construir e
+documentar as próprias APIs</span><span>4</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Iniciante: Ouviu falar, mas nunca
+implementou ou consumiu em código.</span><span>4</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%; background: var(--primary-light)"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Consumidor: Sabe consumir APIs de
+terceiros </span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%; background: var(--primary-dark)"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEÇÃO 3: HARDWARE E SISTEMAS EMBARCADOS -->
+        <div class="dashboard" style="background-color: rgba(11, 151, 191, 0.03); border-color: var(--primary-light); margin-top: 40px;">
+            <p class="dashboard-description">
+                <strong>Hardware e Sistemas Embarcados:</strong> Esta seção detalha a proficiência técnica na parte física, eletrónica e integração de sistemas de baixo nível.
+            </p>
+
+            <!-- Card 01: Experiência com Hardware -->
+            <div class="metric-card">
+                <div class="metric-title">Experiência com Hardware & Micrcontoladores</div>
+                <div class="bar-label"><span>Pergunta feita: Qual seu nível de experiência com Hardware e Microcontroladores?</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Mede o nível de prática real com arquiteturas (ESP32, Arduino, PIC) e a capacidade de leitura de esquemáticos e protocolos de comunicação (I2C/SPI).
+                </p>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Avançado</span><span>4</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Intermediário</span><span>3</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 33%; background: var(--primary-light)"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Iniciante</span><span>2</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 22%; background: var(--primary-light)"></div></div>
+                </div>
+                
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    * Guia de respostas presentes no formulário:
+                </p>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    - Iniciante (Contato apenas com Arduino básico, montagens simples em protoboard, seguir tutoriais da internet como piscar LEDs ou ler sensores básicos).
+                </p>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    - Intermediário (Uso de Arduino e ESP32 em projetos de faculdade para disciplinas, compreensão de portas lógicas, integração de módulos comuns e adaptação de códigos existentes).
+                </p>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    - Avançado (Desenvolvimento de projetos próprios, uso de Arduino, Raspberry Pi ou ESP32 com recursos IoT (Wi-Fi/Bluetooth), criação da lógica do zero, comunicação entre dispositivos).
+                </p>
+            </div>
+
+            <!-- Card 02: Design de PCB -->
+            <div class="metric-card">
+                <div class="metric-title">Design de Placas (PCB)</div>
+                <div class="bar-label"><span>Pergunta feita: Sobre Design de Placas de Circuito Impresso (PCB) e softwares voltados para Circuitos, quais ferramentas você domina?</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Este card identifica as ferramentas de EDA (Electronic Design Automation) que os membros dominam para criação de circuitos impressos.
+                </p>
+                <div class="tags-container">
+                    <span class="tag-pill active">Tinkercad (8 membros)</span>
+                    <span class="tag-pill active">Wokwi (5 membros)</span>
+                    <span class="tag-pill active">Proteus (5 membros)</span>
+                    <span class="tag-pill active">EasyEDA (2 membros)</span>
+                    <span class="tag-pill active">KiCad (1 membro)</span>
+                    <span class="tag-pill">Nenhum contato (1 membro)</span>
+                </div>
+            </div>
+
+            <!-- Card 03: Internet das Coisas (IoT) -->
+            <div class="metric-card">
+                <div class="metric-title">IoT e Protocolos de Rede</div>
+                <div class="bar-label"><span>Pergunta feita: No contexto de IoT, você tem experiência com protocolos de comunicação de rede?</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Avalia quantos membros teve o contato em protocolos como MQTT, HTTP e integração de dispositivos em rede.
+                </p>
+                <div class="bar-row">
+                    <div class="bar-label"><span>MQTT</span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>HTTP/HTPPS</span><span>4</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>WebSockets</span><span>2</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 22%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>LoRaWAN</span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Bluetooth Low Energy (BLE)</span><span>3</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 33%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Zigbee</span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Nenhuma das opções</span><span>2</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 22%"></div></div>
+                </div>
+            </div>
+
+            <!-- Card 04: Robótica e 3D -->
+            <div class="metric-card">
+                <div class="metric-title">Robótica e Modelagem 3D</div>
+                <div class="bar-label"><span>Pergunta feita: No âmbito da Robótica e Modelagem 3D, em quais áreas você pode contribuir?</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Áreas específicas onde os membros podem contribuir em projetos mecânicos e de integração robótica.
+                </p>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Modelagem CAD (SolidWorks/
+Fusion 360)</span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Impressão 3D e fatiamento
+</span><span>0</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 0%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>ROS (Robot Operating System)
+</span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Integração de sensores/atuadores (Programação, Montagem do CIrcuitos)</span><span>7</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 77%"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>Nenhuma</span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%"></div></div>
+                </div>
+                
+            </div>
+        </div>
+
+        <!-- SEÇÃO 4: DADOS E INTELIGÊNCIA ARTIFICIAL -->
+        <div class="dashboard" style="background-color: rgba(11, 151, 191, 0.03); border-color: var(--primary-light); margin-top: 40px;">
+            <p class="dashboard-description">
+                <strong>Dados e Inteligência Artificial:</strong> Agrupa as competências de manipulação de informação, estruturação de bancos de dados e familiaridade com modelos inteligentes.
+            </p>
+
+            <!-- Card 01: Familiaridade com IA -->
+            <div class="metric-card">
+                <div class="metric-title">Inteligência Artificial e Ciência de Dados</div>
+                <div class="bar-label"><span>Pergunta feita: Qual sua familiaridade com Inteligência Artificial e Ciência de Dados?</span></div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Mede o nível de conhecimento teórico e prático em algoritmos de Machine Learning e manipulação de dados em uma escala de 1 a 5.
+                </p>
+                <div class="chart-columns">
+                    <div class="col-wrapper">
+                        <span class="col-value">1 membro</span>
+                        <div class="col-bar" style="height: 11%;"></div>
+                        <span class="col-label">1</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">3 membros</span>
+                        <div class="col-bar highlight" style="height: 33%;"></div>
+                        <span class="col-label">2</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">2 membros</span>
+                        <div class="col-bar" style="height: 22%;"></div>
+                        <span class="col-label">3</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">1 membro</span>
+                        <div class="col-bar" style="height: 11%;"></div>
+                        <span class="col-label">4</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">2 membros</span>
+                        <div class="col-bar" style="height: 22%;"></div>
+                        <span class="col-label">5</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 02: Bancos Relacionais -->
+            <div class="metric-card">
+                <div class="metric-title">Bancos de Dados Relacionais</div>
+                <div class="bar-label"><span>Pergunta feita: Qual seu nível de experiência com Bancos de Dados? [Bancos Relacionais (MySQL, PostgreSQL, SQLite)]</span></div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Reflete a capacidade de modelagem SQL, criação de tabelas e consultas complexas.
+                </p>
+                <div class="chart-columns">
+                    <div class="col-wrapper">
+                        <span class="col-value">1 membro</span>
+                        <div class="col-bar" style="height: 11%;"></div>
+                        <span class="col-label">Nunca utilizei</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">1 membro</span>
+                        <div class="col-bar highlight" style="height: 11%;"></div>
+                        <span class="col-label">Básico</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">7 membros</span>
+                        <div class="col-bar" style="height: 77%;"></div>
+                        <span class="col-label">Intermediário</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 03: Bancos Não-Relacionais -->
+            <div class="metric-card">
+                <div class="metric-title">Bancos de Dados NoSQL</div>
+                <div class="bar-label"><span>Pergunta feita: Qual seu nível de experiência com Bancos de Dados? [Bancos Não-Relacionais / NoSQL (MongoDB, Firebase, Redis)]</span></div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Experiência com persistência de dados em formatos flexíveis (Documentos, Chave-Valor).
+                </p>
+                <div class="chart-columns">
+                    <div class="col-wrapper">
+                        <span class="col-value">4 membros</span>
+                        <div class="col-bar" style="height: 44%;"></div>
+                        <span class="col-label">Nunca utilizei</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">4 membros</span>
+                        <div class="col-bar highlight" style="height: 44%;"></div>
+                        <span class="col-label">Básico</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">1 membro</span>
+                        <div class="col-bar" style="height: 11%;"></div>
+                        <span class="col-label">Intermediário</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEÇÃO 5: FERRAMENTAS E FLUXO DE TRABALHO -->
+        <div class="dashboard" style="background-color: rgba(11, 151, 191, 0.03); border-color: var(--primary-light); margin-top: 40px;">
+            <p class="dashboard-description">
+                <strong>Ferramentas e Fluxo de Trabalho:</strong> Focada em como o membro trabalha em equipa, gere o seu código e garante a qualidade e automação do desenvolvimento.
+            </p>
+
+            <!-- Card 01: Versionamento de Código (Git) -->
+            <div class="metric-card">
+                <div class="metric-title">Versionamento de Código</div>
+                <div class="bar-label">
+                    <span><b>Pergunta feita:</b> Você possui experiência com versionamento de código e ferramentas de colaboração? Avalie sua autonomia para trabalhar em repositórios compartilhados</span>
+                </div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Avalia a maturidade da equipe no uso de Git para colaboração técnica e organização de fluxo de trabalho.
+                </p>
+                
+                <div class="chart-columns">
+                    <div class="col-wrapper">
+                        <span class="col-value">1 membro</span>
+                        <div class="col-bar" style="height: 11%;"></div>
+                        <span class="col-label">Zero</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">1 membro</span>
+                        <div class="col-bar highlight" style="height: 11%;"></div>
+                        <span class="col-label">Básico</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">5 membros</span>
+                        <div class="col-bar" style="height: 55%;"></div>
+                        <span class="col-label">Intermediário</span>
+                    </div>
+                    <div class="col-wrapper">
+                        <span class="col-value">4 membros</span>
+                        <div class="col-bar" style="height: 11%;"></div>
+                        <span class="col-label">Avançado</span>
+                    </div>
+                </div>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    * Guia de respostas presentes no formulário:
+                </p>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    - Zero: Nunca usei Git. Salvo meus códigos em pastas locais ou ferramentas de nuvem (Drive/Dropbox).
+                </p>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    - Básico: Conheço os comandos básicos (add, commit, push), mas geralmente uso interfaces visuais e tenho dificuldade se algo sai do comum.
+                </p>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    - Intermediário (Trabalho em Equipe): Entendo o fluxo de trabalho do grupo. Sei criar branches, abrir Pull Requests e entendo como as contribuições de diferentes pessoas se juntam no projeto.
+                </p>
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    - Avançado: Tenho domínio técnico para resolver problemas. Sei lidar com conflitos de mesclagem (merge conflicts) complexos e utilizo comandos como stash, rebase ou checkouts de versões específicas.
+                </p>
+                </div>
+
+            <!-- Card 02: Práticas de Software e DevOps -->
+            <div class="metric-card">
+                <div class="metric-title">Práticas de Software e DevOps</div>
+                <div class="bar-label"><span>Pergunta feita: Qual seu conhecimento em Práticas de Software e DevOps?</span></div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 15px;">
+                    Identifica o conhecimento em automação, padronização de ambientes e boas práticas de escrita de código.
+                </p>
+
+                <div class="bar-row">
+                    <div class="bar-label"><span>Docker / Containers (Essencial para padronizar ambientes)</span><span>5</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 55%"></div></div>
+                </div>
+
+                <div class="bar-row">
+                    <div class="bar-label"><span>Clean Code / SOLID (Boas práticas de escrita e arquitetura)</span><span>4</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%"></div></div>
+                </div>
+
+                <div class="bar-row">
+                    <div class="bar-label"><span>Testes Automatizados (Unitários, Integração)</span><span>4</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 44%"></div></div>
+                </div>
+
+                <div class="bar-row">
+                    <div class="bar-label"><span>CI/CD (Automação de deploy e testes)</span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%"></div></div>
+                </div>
+
+                <div class="bar-row">
+                    <div class="bar-label"><span>Nenhuma / Iniciante</span><span>1</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 11%"></div></div>
+                </div>
+
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 15px; line-height: 1.4; font-style: italic;">
+                    - Sobre iniciante, foi infomado no formulário que começou a utilziar a ferramenta do Docker por um necessidade em um projeto, então ainda está em um nível bem iniciante.
+                </p>
+            </div>
+        </div>
+<!-- SEÇÃO 6: DESENVOLVIMENTO PROFISSIONAL E INTERESSES -->
+        <div class="dashboard" style="background-color: rgba(11, 151, 191, 0.03); border-color: var(--primary-light); margin-top: 40px; display: flex; flex-direction: column; gap: 20px; padding: 20px;">
+            
+            <p class="dashboard-description" style="width: 100%; margin-bottom: 0;">
+                <strong>Desenvolvimento Profissional e Motivação:</strong> Planos de aprendizado e o que motiva os membros a integrarem o grupo de pesquisa.
+            </p>
+
+            <!-- Card de Balões (Depoimentos Anônimos) -->
+            <div class="metric-card" style="width: 100%; margin: 0;">
+                <div class="metric-title">Voz dos Membros: Aspirações e Foco</div>
+                <div class="bar-label">
+                    <span style="display: block; line-height: 1.4;"><b>Pergunta feita:</b> Descreva brevemente seus planos de aprendizado para os próximos meses e o que te motiva no grupo.</span>
+                </div>
+                
+                <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 20px; margin-top: 10px;">
+                    Esta seção apresenta os feedbacks reais e as expectativas individuais de crescimento técnico coletadas na pesquisa.
+                </p>
+                
+                <!-- Grid de Balões Ajustado para Mobile (minmax reduzido para 280px) -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; margin-top: 20px;">
+                    
+                    <!-- Resposta 1 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Aperfeiçoamento: quero melhorar minhas skills em devops, automação, LLm, e desenvolvimento de software no geral. Além do que eu já sei: quero aprender mais sobre modelagem e impressão 3d"</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                    <!-- Resposta 2 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Além de aperfeiçoar o que eu já sei de IA, quero estabelecer uma base com a área de automação com o objetivo final de poder planejar e desenvolver uma placa PCB desde a idealização até a concepção a fim de ter uma repertório para além do desenvolvimento de software."</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                    <!-- Resposta 3 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Eu gostaria de me especializar mais no processo para desenvolver sistemas embarcados, desde a prototipagem até a montagem final. Tenho conhecimento entre o básico e intermediário, mas sinto que seria interessante levar para projetos um pouco mais complexos, ja que até agora participei de projetos relativamente simples."</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                    <!-- Resposta 4 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Gostaria muito de me especializar na parte de Inteligência Artificial. Principalmente participando de projetos, já que aqui na faculdade se vê muito sobre a teoria, mas sinto que falta a mão na massa!"</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                    <!-- Resposta 5 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Eu gosto e estudo IA e Machine Learning. Porém, gostaria de aprofundar meus conhecimentos teóricos/práticos em outros conceitos de deep learning e deep reinforcement learning. Assim como ter um domínio total do uso de frameworks como Pytorch e Tensorflow, e domínio do Docker para integração em projetos futuros."</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                    <!-- Resposta 6 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Quero aprofundar meus conhecimentos em visão computacional, evoluindo do que já sei com OpenCV para rastreamento de múltiplos objetos em tempo real e calibração de câmera. Quero me especializar em algoritmos de controle, partindo do zero até dominar controle PID, cinemática de robôs com movimentação omnidirecional e planejamento de trajetória. Além disso, quero adquirir conhecimentos em algoritmos de estratégia e tomada de decisão para sistemas multi-agente autônomos."</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                    <!-- Resposta 7 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Sou bem iniciante quando se trata desses projetos e tenho muita pouca experiência com softwares. Queria aproveitar essa oportunidade para aprimorar minhas habilidades e desenvolver projetos e circuitos mais complexos. Como sou da elétrica, não tenho tanto contato com essas ferramentas, mas gostaria de aprender. Sei inglês e acho bem interessante as ideias do Nuclic de perseguir competições."</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                    <!-- Resposta 8 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Transição: Sempre foquei em Arduino e Esp e na organização, preciso de mais conhecimento técnico e tenho curiosidade de desenvolver projetos com IA assim como os que vejo no Nuclic. Sempre tive vontade de fazer o carnaubinha, mas na época eu não sabia por onde começar, hoje tenho mais noção do que começar a estudar pra desenvolver ele. Pretendo dar início próximo semestre."</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                    <!-- Resposta 9 -->
+                    <div style="background: white; border-radius: 12px; border: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+                        <p style="font-size: 13px; line-height: 1.5; color: var(--text-main);">"Além do que eu já sei"</p>
+                        <span style="display: block; margin-top: 15px; font-weight: bold; font-size: 10px; color: var(--primary-dark); text-transform: uppercase; letter-spacing: 1px;">— Membro da Equipe</span>
+                    </div>
+
+                </div>
+
+                <p style="font-size: 11px; color: var(--text-muted); margin-top: 25px; line-height: 1.4; font-style: italic; border-top: 1px solid var(--border); padding-top: 10px;">
+                    * <b>Nota Geral:</b> As respostas indicam uma forte inclinação para o aprendizado baseado em projetos e o desejo de suprir lacunas entre teoria e prática.
+                </p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Laboratório de Sistemas de Computação (Nuclic)</p>
+        <p style="font-family: var(--font-code); font-size: 11px; margin-top: 10px; color: var(--primary);">UFC Campus
+            Sobral · 2026</p>
+    </footer>
+</body>
+
+</html>
